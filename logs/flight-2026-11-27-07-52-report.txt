@@ -1,6 +1,6 @@
 Evaporate flight report
-Started 2026-11-27T07:52:26.863Z, written 2026-11-27T18:13:58.438Z
-Readings kept: 3690 (full detail in flight-2026-11-27-07-52.jsonl)
+Started 2026-11-27T07:52:26.863Z, written 2026-11-27T19:43:42.738Z
+Readings kept: 4217 (full detail in flight-2026-11-27-07-52.jsonl)
 Now: RJTT, ground 10.0 of 10 (the weather says 10.0), sim wet reading 1
 Biggest difference between the ground and the weather's value (without rain falling): 10.0
 What happened:
@@ -9,3 +9,5 @@ What happened:
   07:52:30Z set the ground at KSEA to 8.8
   08:12:22Z took off with the ground at 8.8
   18:13:58Z landed at RJTT with the ground at 10.0, sim wet reading 1
+  18:24:10Z set the ground at RJTT to 10.0
+  19:43:42Z stopped (the sim closed)
