@@ -1,0 +1,34 @@
+name: Bug report
+description: Something in Evaporate went wrong
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Airport and aircraft
+      placeholder: RJTT, A350-900
+  - type: input
+    id: when
+    attributes:
+      label: When (date and rough time)
+  - type: dropdown
+    id: gfx
+    attributes:
+      label: GFX spray link
+      options:
+        - "On"
+        - "Off"
+        - Not sure
+  - type: textarea
+    id: files
+    attributes:
+      label: Log or bug file
+      description: Drag in the flight log from logs/ or the file from bugs/. Leave out your name, e-mail address, keys and Pilot ID.
